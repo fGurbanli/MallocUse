@@ -4,7 +4,7 @@
 void GetUserInput(int* ptr);
 
 int main(void) {
-    int* input = (int*)malloc(sizeof(int));
+    int* input = malloc(sizeof(int));
     printf("\nEnter a number: ");
     GetUserInput(input);
     if (input == NULL)
