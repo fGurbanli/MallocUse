@@ -12,6 +12,12 @@ int main(void) {
     }
     printf("\nEnter a number: ");
     GetUserInput(input);
+    if (*input <= 0)
+    {
+        printf("Size must be positive!\n");
+        free(input);
+        return 1;
+    }
     int* arr = malloc(*input * sizeof(int));
     if (arr == NULL)
     {
