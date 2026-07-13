@@ -7,6 +7,11 @@ int main(void) {
     int* input = (int*)malloc(sizeof(int));
     printf("\nEnter a number: ");
     GetUserInput(input);
+    if (input == NULL)
+    {
+        printf("Memory allocation failed!\n");
+        return 1;
+    }
     printf("\nEntered number is: %d", *input);
     free(input);
 }
